@@ -1,4 +1,4 @@
-## Discord + Whatsapp + Slack
+
 # Chatify
 (for the closed community)
 
